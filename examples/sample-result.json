@@ -1,0 +1,9 @@
+{
+  "model": "example-local-model",
+  "ttft_ms": 420,
+  "tokens_per_second": 38.5,
+  "prompt_tokens": 128,
+  "completion_tokens": 256,
+  "total_seconds": 7.07,
+  "peak_memory_mb": 8192
+}
